@@ -1,0 +1,32 @@
+{
+  "name": "tp-s1_81",
+  "version": "1.0.0",
+  "description": "TP's1 project for the SJBIT AXIOM Hackathon.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node seed.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/KAVEENDRA-ISE/TP-s1_81.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/KAVEENDRA-ISE/TP-s1_81/issues"
+  },
+  "homepage": "https://github.com/KAVEENDRA-ISE/TP-s1_81#readme",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "express-rate-limit": "^8.2.1",
+    "express-validator": "^7.3.0",
+    "helmet": "^8.1.0",
+    "mongoose": "^8.19.3",
+    "multer": "^2.0.2",
+    "tesseract.js": "^6.0.1"
+  }
+}
