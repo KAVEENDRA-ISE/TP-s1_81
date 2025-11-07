@@ -1,0 +1,46 @@
+{
+  "headache": {
+    "ailment": "Headache",
+    "description": "Pain or discomfort in the head or upper neck. Most are tension headaches.",
+    "medicines": ["Paracetamol", "Ibuprofen"],
+    "remedies": [
+      "Rest in a quiet, dark room.",
+      "Drink a full glass of water to rule out dehydration.",
+      "Apply a cold compress to your forehead."
+    ],
+    "warning": "Seek medical help if the headache is sudden and severe, or comes with fever, stiff neck, or confusion."
+  },
+  "fever": {
+    "ailment": "Fever",
+    "description": "A temporary increase in body temperature, often due to an illness.",
+    "medicines": ["Paracetamol", "Ibuprofen"],
+    "remedies": [
+      "Get plenty of rest.",
+      "Drink lots of fluids (water, broth, or juice) to stay hydrated.",
+      "Take a lukewarm bath."
+    ],
+    "warning": "See a doctor if your fever is above 103°F (39.4°C) or lasts for more than 3 days."
+  },
+  "cough": {
+    "ailment": "Cough & Cold",
+    "description": "A reflex action to clear your airways of mucus and irritants.",
+    "medicines": ["Diphenhydramine"],
+    "remedies": [
+      "Drink warm fluids like honey and lemon tea or soup.",
+      "Gargle with warm salt water.",
+      "Use a humidifier or take a steamy shower."
+    ],
+    "warning": "See a doctor if your cough lasts more than two weeks, you cough up blood, or have chest pain."
+  },
+  "allergies": {
+    "ailment": "Allergies / Runny Nose",
+    "description": "An immune system response to a foreign substance (allergen).",
+    "medicines": ["Cetirizine", "Diphenhydramine"],
+    "remedies": [
+      "Avoid your known allergy triggers.",
+      "Rinse your nasal passages with a saline solution.",
+      "Keep windows closed during high pollen seasons."
+    ],
+    "warning": "Seek emergency care for severe allergic reactions (anaphylaxis), which cause difficulty breathing or swelling of the throat."
+  }
+}
